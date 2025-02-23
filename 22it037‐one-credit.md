@@ -19,6 +19,8 @@ username:rakshana008
 9.Git branch 
 COMMAND - git branch -m main
 ![image](https://github.com/user-attachments/assets/e3c87cab-cd6e-4e2b-aa45-1a11010bad41)
+10. Git push
+![image](https://github.com/user-attachments/assets/d64a3965-2229-4873-b35c-7cc7bc3faa8a)
 
 
 
