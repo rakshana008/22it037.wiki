@@ -8,6 +8,14 @@ username:rakshana008
 username:rakshana008
 4.change normal folder
 ![image](https://github.com/user-attachments/assets/6d511bcf-f95b-4686-9d6f-5046c8b7160a)
+5.Git add
+![image](https://github.com/user-attachments/assets/8fde28bf-ba08-4bbf-9258-98f8f7e014fc)
+6. Git username and mail
+![image](https://github.com/user-attachments/assets/317fffb1-9e24-4ed7-af6f-82bcd7c1b8b7)
+7.Git commit
+![image](https://github.com/user-attachments/assets/579d643a-dbce-45ae-b232-970e10d1a035)
+
+
 
 
 
