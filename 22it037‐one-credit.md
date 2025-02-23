@@ -16,6 +16,9 @@ username:rakshana008
 ![image](https://github.com/user-attachments/assets/579d643a-dbce-45ae-b232-970e10d1a035)
 8. Git log
 ![image](https://github.com/user-attachments/assets/0c5d04be-9c6c-4a2f-ac26-c297d74fccdb)
+9.Git branch
+![image](https://github.com/user-attachments/assets/e3c87cab-cd6e-4e2b-aa45-1a11010bad41)
+
 
 
 
