@@ -4,9 +4,9 @@ git --version
 ![image](https://github.com/user-attachments/assets/eadaf290-b9eb-4edc-9551-81c95931b8a7)
 2.Created github account
 username:rakshana008
-3.created dockerhub account
+3.Created dockerhub account
 username:rakshana008
-4.change normal folder
+4.Change normal folder
 ![image](https://github.com/user-attachments/assets/6d511bcf-f95b-4686-9d6f-5046c8b7160a)
 5.Git add
 ![image](https://github.com/user-attachments/assets/8fde28bf-ba08-4bbf-9258-98f8f7e014fc)
@@ -21,6 +21,8 @@ COMMAND - git branch -m main
 ![image](https://github.com/user-attachments/assets/e3c87cab-cd6e-4e2b-aa45-1a11010bad41)
 10. Git push
 ![image](https://github.com/user-attachments/assets/d64a3965-2229-4873-b35c-7cc7bc3faa8a)
+![image](https://github.com/user-attachments/assets/5fe6bd42-ad1b-4d0a-9e36-8af71e5d6716)
+
 
 
 
