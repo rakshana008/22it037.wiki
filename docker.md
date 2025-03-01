@@ -6,5 +6,11 @@
 ![image](https://github.com/user-attachments/assets/ddd5abb1-3419-4bd3-a0a8-9c4bdecb5c15)
 4.dockerbpull image (error cleared)
 ![image](https://github.com/user-attachments/assets/18cde0f8-a57a-40b4-bf5d-693968fce0eb)
+5. docker pull hello-world
+![image](https://github.com/user-attachments/assets/d557c52a-109a-4b1c-9836-22f988a75d86)
+6. docker remove image(docker rmi ngnix)
+![image](https://github.com/user-attachments/assets/bf384a24-b3ca-4278-9e72-321998cefe39)
+
+
 
 
