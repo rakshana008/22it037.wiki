@@ -10,6 +10,9 @@
 ![image](https://github.com/user-attachments/assets/d557c52a-109a-4b1c-9836-22f988a75d86)
 6. docker remove image(docker rmi ngnix)
 ![image](https://github.com/user-attachments/assets/bf384a24-b3ca-4278-9e72-321998cefe39)
+7.docker run hello-world
+![image](https://github.com/user-attachments/assets/865afd95-2e4e-4a16-b35d-72ae7ac29b27)
+
 
 
 
