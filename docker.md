@@ -18,6 +18,9 @@
 ![image](https://github.com/user-attachments/assets/c6ddf30c-4179-4135-a375-5deb44c201a1)
 10.docker image view(docker images or docker image ls)
 ![image](https://github.com/user-attachments/assets/f2238e2c-842e-415c-9a79-55c61b234f83)
+11.docker run getting-started
+![image](https://github.com/user-attachments/assets/a6a653eb-3067-440a-be17-8fb3d7dc6781)
+
 
 
 
