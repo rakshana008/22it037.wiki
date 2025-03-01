@@ -22,6 +22,9 @@ COMMAND - git branch -m main
 10. Git push
 ![image](https://github.com/user-attachments/assets/d64a3965-2229-4873-b35c-7cc7bc3faa8a)
 ![image](https://github.com/user-attachments/assets/5fe6bd42-ad1b-4d0a-9e36-8af71e5d6716)
+11. docker version
+![image](https://github.com/user-attachments/assets/c945a01b-0467-4305-99fd-52a14872ffb6)
+
 
 
 
