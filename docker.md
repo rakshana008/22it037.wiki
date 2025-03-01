@@ -16,6 +16,8 @@
 ![image](https://github.com/user-attachments/assets/8e57bdff-5295-4177-8eab-48e6f2d0f61a)
 9.docker rm <container.id>
 ![image](https://github.com/user-attachments/assets/c6ddf30c-4179-4135-a375-5deb44c201a1)
+10.docker image view(docker images or docker image ls)
+![image](https://github.com/user-attachments/assets/f2238e2c-842e-415c-9a79-55c61b234f83)
 
 
 
