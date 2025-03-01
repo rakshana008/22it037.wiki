@@ -24,6 +24,9 @@ COMMAND - git branch -m main
 ![image](https://github.com/user-attachments/assets/5fe6bd42-ad1b-4d0a-9e36-8af71e5d6716)
 11. docker version
 ![image](https://github.com/user-attachments/assets/c945a01b-0467-4305-99fd-52a14872ffb6)
+12.docker image
+![image](https://github.com/user-attachments/assets/0e6d7684-583d-4423-bd22-abf8b18f22c7)
+
 
 
 
