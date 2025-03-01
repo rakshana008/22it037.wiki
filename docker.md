@@ -14,6 +14,9 @@
 ![image](https://github.com/user-attachments/assets/865afd95-2e4e-4a16-b35d-72ae7ac29b27)
 8. docker container ls,docker ps, docker ps-a
 ![image](https://github.com/user-attachments/assets/8e57bdff-5295-4177-8eab-48e6f2d0f61a)
+9.docker rm <container.id>
+![image](https://github.com/user-attachments/assets/c6ddf30c-4179-4135-a375-5deb44c201a1)
+
 
 
 
