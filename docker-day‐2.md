@@ -6,5 +6,10 @@
 ![image](https://github.com/user-attachments/assets/ec3a1bbe-5988-42c1-966f-165d8e217258)
 4.DOCKER IMAGE HAS BEEN PUSHED
 ![image](https://github.com/user-attachments/assets/c56d54db-4e89-4010-899e-dffb4c480f6a)
+5.docker compose image
+![image](https://github.com/user-attachments/assets/540b3051-2f82-48b4-9210-53186650f804)
+6.docker compose -d for(running in backend)
+![image](https://github.com/user-attachments/assets/9eb7fdde-1eaf-464d-946c-f8f74a55d2d4)
+
 
 
